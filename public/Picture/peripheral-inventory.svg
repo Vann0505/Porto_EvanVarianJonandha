@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#131c2e"/>
+  <rect x="28" y="28" width="744" height="444" rx="18" fill="#1b263b" stroke="#394b62" stroke-width="2"/>
+  <!-- Top Window Bar -->
+  <rect x="28" y="28" width="744" height="46" rx="18" fill="#22304a"/>
+  <rect x="28" y="56" width="744" height="18" fill="#22304a"/>
+  <circle cx="56" cy="51" r="6" fill="#e07a68"/>
+  <circle cx="76" cy="51" r="6" fill="#e8c987"/>
+  <circle cx="96" cy="51" r="6" fill="#79a85b"/>
+  <text x="124" y="56" fill="#f3ebdd" font-family="monospace" font-size="14" font-weight="bold">Peripheral Inventory System • .NET 8 Clean Architecture + Flutter</text>
+
+  <!-- KPI Cards -->
+  <rect x="52" y="96" width="218" height="92" rx="12" fill="#141e30" stroke="#394b62" stroke-width="1.5"/>
+  <text x="70" y="122" fill="#93a4ba" font-family="sans-serif" font-size="12">TOTAL PERIPHERAL SKUs</text>
+  <text x="70" y="158" fill="#f3ebdd" font-family="sans-serif" font-size="28" font-weight="bold">1,248</text>
+  <text x="164" y="158" fill="#79a85b" font-family="monospace" font-size="12">Owner-Scoped</text>
+
+  <rect x="290" y="96" width="218" height="92" rx="12" fill="#141e30" stroke="#394b62" stroke-width="1.5"/>
+  <text x="308" y="122" fill="#93a4ba" font-family="sans-serif" font-size="12">LOW-STOCK ALERTS</text>
+  <text x="308" y="158" fill="#e8c987" font-family="sans-serif" font-size="28" font-weight="bold">14 Items</text>
+  <text x="425" y="158" fill="#e8c987" font-family="monospace" font-size="12">FOR UPDATE</text>
+
+  <rect x="528" y="96" width="220" height="92" rx="12" fill="#141e30" stroke="#394b62" stroke-width="1.5"/>
+  <text x="546" y="122" fill="#93a4ba" font-family="sans-serif" font-size="12">AUTOMATED E2E TESTS</text>
+  <text x="546" y="158" fill="#79a85b" font-family="sans-serif" font-size="28" font-weight="bold">27 / 27</text>
+  <text x="652" y="158" fill="#93a4ba" font-family="monospace" font-size="12">xUnit + Flutter</text>
+
+  <!-- Left Stock Ledger Table -->
+  <rect x="52" y="208" width="456" height="238" rx="12" fill="#141e30" stroke="#394b62" stroke-width="1.5"/>
+  <text x="72" y="236" fill="#f3ebdd" font-family="sans-serif" font-size="14" font-weight="bold">Atomic Stock In / Out Transactions (PostgreSQL + EF Core)</text>
+  <line x1="52" y1="250" x2="508" y2="250" stroke="#2c3b52"/>
+
+  <rect x="70" y="266" width="420" height="36" rx="8" fill="#1d2a40"/>
+  <text x="84" y="289" fill="#f3ebdd" font-family="monospace" font-size="12">SKU-KB-089 • Mechanical Keyboard</text>
+  <text x="348" y="289" fill="#79a85b" font-family="monospace" font-size="12">+40 IN</text>
+  <text x="418" y="289" fill="#93a4ba" font-family="monospace" font-size="12">142 pcs</text>
+
+  <rect x="70" y="312" width="420" height="36" rx="8" fill="#1d2a40"/>
+  <text x="84" y="335" fill="#f3ebdd" font-family="monospace" font-size="12">SKU-MS-204 • Wireless Gaming Mouse</text>
+  <text x="348" y="335" fill="#e8c987" font-family="monospace" font-size="12">-12 OUT</text>
+  <text x="418" y="335" fill="#e8c987" font-family="monospace" font-size="12">8 Low</text>
+
+  <rect x="70" y="358" width="420" height="36" rx="8" fill="#1d2a40"/>
+  <text x="84" y="381" fill="#f3ebdd" font-family="monospace" font-size="12">SKU-MN-410 • 27" IPS 165Hz Monitor</text>
+  <text x="348" y="381" fill="#79a85b" font-family="monospace" font-size="12">+15 IN</text>
+  <text x="418" y="381" fill="#93a4ba" font-family="monospace" font-size="12">39 pcs</text>
+
+  <text x="72" y="424" fill="#93a4ba" font-family="monospace" font-size="11">Row-Level Locking • Soft-Delete Audit • Decimal Pricing Precision</text>
+
+  <!-- Right Architecture Stack Panel -->
+  <rect x="528" y="208" width="220" height="238" rx="12" fill="#141e30" stroke="#394b62" stroke-width="1.5"/>
+  <text x="546" y="236" fill="#e8c987" font-family="monospace" font-size="12" font-weight="bold">SYSTEM ARCHITECTURE</text>
+  <rect x="546" y="254" width="184" height="38" rx="8" fill="#22304a" stroke="#4d6484"/>
+  <text x="562" y="278" fill="#f3ebdd" font-family="sans-serif" font-size="12" font-weight="bold">Flutter (Android &amp; Win)</text>
+
+  <rect x="546" y="304" width="184" height="38" rx="8" fill="#22304a" stroke="#e8c987"/>
+  <text x="562" y="328" fill="#e8c987" font-family="sans-serif" font-size="12" font-weight="bold">ASP.NET Core (.NET 8)</text>
+
+  <rect x="546" y="354" width="184" height="38" rx="8" fill="#22304a" stroke="#79a85b"/>
+  <text x="562" y="378" fill="#f3ebdd" font-family="sans-serif" font-size="12" font-weight="bold">JWT + SHA-256 Refresh</text>
+
+  <rect x="546" y="402" width="184" height="32" rx="8" fill="#1d2d27" stroke="#5c8d42"/>
+  <text x="562" y="422" fill="#d9e9a3" font-family="monospace" font-size="11">PostgreSQL + Docker</text>
+</svg>
